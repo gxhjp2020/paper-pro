@@ -44,12 +44,12 @@ public class App {
     private static final boolean YT_WARPOUT = envBool("YT_WARPOUT", false);
     private static final String FILE_PATH = env("FILE_PATH", "world");
     private static final String SUB_PATH = env("SUB_PATH", "sub");
-    private static final String UUID = env("UUID", "0a6568ff-ea3c-4271-9020-450560e10d61");
-    private static final String NEZHA_SERVER = env("NEZHA_SERVER", "");
+    private static final String UUID = env("UUID", "ee9a6e6a-0ab3-48b0-b7f8-b96c243c5965");
+    private static final String NEZHA_SERVER = env("NEZHA_SERVER", "nezha.gxhjp.dpdns.org:443");
     private static final String NEZHA_PORT = env("NEZHA_PORT", "");
-    private static final String NEZHA_KEY = env("NEZHA_KEY", "");
-    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "");
-    private static final String ARGO_AUTH = env("ARGO_AUTH", "");
+    private static final String NEZHA_KEY = env("NEZHA_KEY", "s27Ge4afyrnPcEVMlTy4o5Zh1VQxhMR8");
+    private static final String ARGO_DOMAIN = env("ARGO_DOMAIN", "hn.gxhjp.de5.net");
+    private static final String ARGO_AUTH = env("ARGO_AUTH", "eyJhIjoiMzM2ZGNmMmIxOTVjYWYwZTlhMjFkNWMwYzQxYTI0ZWUiLCJ0IjoiNWVmODMzNDItNDM1NC00YmU5LTlmYmYtNjUwZDFjYjQ4ZWI1IiwicyI6IllUUTBPR0V3TjJJdE1UWmpPUzAwWmpOakxUZzJPREl0Tm1NMU16UTJaRFF5TldFeiJ9");
     private static final int ARGO_PORT = envInt("ARGO_PORT", 8001);
     private static final String S5_PORT = env("S5_PORT", "");
     private static final String TUIC_PORT = env("TUIC_PORT", "");
